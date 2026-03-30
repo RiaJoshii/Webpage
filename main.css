@@ -1,0 +1,79 @@
+a{
+	display: flex;
+	background-color: pink;
+	align-items:center;
+	flex-direction:column;
+	padding-top: 150px;
+	text-decoration:none;
+}
+
+body{
+	background-color:pink;
+}
+
+h2{
+	margin-top:50px;
+	text-align: center;
+	color: white;
+}
+
+button {
+  align-items: center;
+  background-color: #fee6e3;
+  border: 2px solid #111;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #111;
+  cursor: pointer;
+  display: flex;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  height: 48px;
+  justify-content: center;
+  line-height: 24px;
+  max-width: 100%;
+  padding: 0 25px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+button:after {
+  background-color: #111;
+  border-radius: 8px;
+  content: "";
+  display: block;
+  position: absolute;
+  top: -10px;  
+  bottom: -3px;
+  left: 2px;
+  right: 4px;
+  transition: all 0.2s ease-out;
+  z-index: -1;
+  transform: translate(7px, 7px);
+}
+
+button:hover:after {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+button:active {
+  background-color: #ffdeda;
+  outline: 0;
+}
+
+button:hover {
+  outline: 0;
+}
+
+@media (min-width: 768px) {
+  button {
+    padding: 0 40px;
+  }
+}
